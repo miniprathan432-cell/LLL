@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Roses for You 🌹</title>
+<style>
+body{
+  margin:0;
+  background:black;
+  text-align:center;
+  color:white;
+  overflow:hidden;
+}
+
+/* Falling Roses */
+.rose{
+  position:fixed;
+  top:-50px;
+  font-size:35px;
+  animation:fall 6s linear infinite;
+  text-shadow:0 0 15px red;
+}
+
+@keyframes fall{
+  0% { transform:translateY(0); opacity:1; }
+  100% { transform:translateY(120vh); opacity:0; }
+}
+
+/* Title */
+.title{
+  margin-top:50px;
+  font-size:28px;
+  color:#00aaff;
+  text-shadow:0 0 15px #00aaff;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="title">Babygirl, These Roses Are For You 🌹💙</h1>
+
+<script>
+function dropRose(){
+  const r = document.createElement("div");
+  r.classList.add("rose");
+  r.innerHTML = "🌹";
+
+  // random position
+  r.style.left = Math.random() * 100 + "%";
+
+  // random size
+  r.style.fontSize = (Math.random() * 20 + 25) + "px";
+
+  document.body.appendChild(r);
+
+  // remove after animation
+  setTimeout(() => { r.remove(); }, 6000);
+}
+
+setInterval(dropRose, 200);
+</script>
+
+<br><br>
+<a href="page2.html" style="color:#00aaff; text-shadow:0 0 10px #00aaff;">⬅ Back</a>
+
+</body>
+</html>

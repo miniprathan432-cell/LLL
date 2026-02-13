@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Magic ✨</title>
+<style>
+body{
+  margin:0;
+  background:black;
+  overflow:hidden;
+  color:white;
+  text-align:center;
+}
+
+.spark{
+  position:fixed;
+  top:-10px;
+  color:#00aaff;
+  font-size:15px;
+  animation:fall 4s linear infinite;
+}
+
+@keyframes fall{
+  0%{transform:translateY(0);}
+  100%{transform:translateY(120vh);}
+}
+
+h1{
+  margin-top:80px;
+  color:#00aaff;
+  text-shadow:0 0 20px #00aaff;
+}
+</style>
+</head>
+
+<body>
+
+<h1>You Are My Spark, Babygirl ✨💙</h1>
+
+<script>
+function spark(){
+  const s=document.createElement("div");
+  s.classList.add("spark");
+  s.innerHTML="✨";
+  s.style.left=Math.random()*100+"%";
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),4000);
+}
+setInterval(spark,150);
+</script>
+
+<a style="color:#00aaff;" href="page2.html">⬅ Back</a>
+
+</body>
+</html>

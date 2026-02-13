@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Surprises 🎁</title>
+<style>
+body{
+  background:black;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+}
+
+.btn{
+  margin:15px auto;
+  padding:15px;
+  width:250px;
+  background:#0077ff;
+  color:white;
+  border-radius:12px;
+  text-decoration:none;
+  font-size:18px;
+  box-shadow:0 0 15px #0077ff;
+}
+
+.out{
+  margin-top:20px;
+  font-size:25px;
+  color:#00aaff;
+  text-shadow:0 0 10px #00aaff;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Choose a Surprise, Babygirl 💙</h2>
+
+<a class="btn" onclick="show('🌹 A rose for you 💙')">Rose 🌹</a>
+<a class="btn" onclick="show('🤗 A warm hug from Daddy 💙')">Hug 🤗</a>
+<a class="btn" onclick="show('😘 A sweet kiss for my babygirl 💙')">Kiss 😘</a>
+<a class="btn" onclick="show('💙 I love you more every second 💙')">Love 💙</a>
+
+<div class="out" id="msg"></div>
+
+<script>
+function show(txt){
+  document.getElementById("msg").innerHTML=txt;
+}
+</script>
+
+<br>
+<a style="color:#00aaff;" href="page2.html">⬅ Back</a>
+
+</body>
+</html>
